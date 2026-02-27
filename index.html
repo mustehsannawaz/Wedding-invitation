@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabarruk Fatma & Sahil Parwaz— Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #FDFBF7;
+    --parchment: #F0E6D3;
+    --gold: #B8860B;
+    --gold-light: #9A6E00;
+    --gold-pale: #7A5200;
+    --peach: #E8D0B0;
+    --rose: #C9A882;
+    --deep: #2C1A0E;
+    --text: #3E2723;
+    --text-light: #5D3A1A;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  
+  .ornament {
+    display: block;
+    text-align: center;
+    color: var(--gold);
+    font-size: 1.4rem;
+    letter-spacing: 0.5em;
+    margin: 0.5rem 0;
+    opacity: 0.9;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem auto;
+    max-width: 320px;
+  }
+  .divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold));
+  }
+  .divider::after {
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+  .divider-diamond {
+    width: 8px; height: 8px;
+    background: var(--gold);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  
+  #hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    
+    background: url('https://media-api.xogrp.com/images/5f56faf4-e7f2-4096-8897-9c7eced4fcf8?auto=format&fit=max&w=1200&q=70') center/cover no-repeat;
+    filter: brightness(0.42) saturate(0.8) sepia(0.3);
+    transform: scale(1.08);
+    transition: transform 12s ease-out;
+  }
+  #hero:hover .hero-bg { transform: scale(1.0); }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 60%, rgba(200,151,58,0.18) 0%, rgba(30,15,5,0.65) 100%);
+  }
+
+  .hero-frame {
+    position: absolute;
+    inset: 28px;
+    border: 1px solid rgba(200,151,58,0.5);
+    pointer-events: none;
+  }
+  .hero-frame::before {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(200,151,58,0.25);
+  }
+
+  
+  .hero-frame .corner {
+    position: absolute;
+    width: 40px; height: 40px;
+    border-color: var(--gold-light);
+    border-style: solid;
+    opacity: 0.8;
+  }
+  .corner.tl { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
+  .corner.tr { top: -1px; right: -1px; border-width: 2px 2px 0 0; }
+  .corner.bl { bottom: -1px; left: -1px; border-width: 0 0 2px 2px; }
+  .corner.br { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1.8s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.45em;
+    color: #F5E6C8;
+    text-transform: uppercase;
+    margin-bottom: 1.8rem;
+  }
+
+  .hero-names {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3.5rem, 9vw, 7.5rem);
+    color: #fff;
+    line-height: 1.1;
+    text-shadow: 0 4px 30px rgba(0,0,0,0.5), 0 0 60px rgba(184,134,11,0.4);
+  }
+
+  .bride-name {
+    color: #FFE08A;
+    font-size: clamp(4rem, 10vw, 8.5rem);
+    text-shadow: 0 4px 40px rgba(184,134,11,0.6), 0 0 80px rgba(184,134,11,0.3);
+  }
+
+  .hero-ampersand {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    color: #F0D080;
+    display: block;
+    margin: 0.3rem 0;
+  }
+
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    font-style: italic;
+    color: rgba(255,255,255,0.9);
+    margin-top: 1.2rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.4em;
+    color: #F0D080;
+    text-transform: uppercase;
+    margin-top: 0.6rem;
+  }
+
+ 
+  .countdown {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .countdown-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(184,134,11,0.15);
+    border: 1px solid rgba(184,134,11,0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 4px;
+    padding: 0.9rem 1.2rem 0.7rem;
+    min-width: 72px;
+  }
+
+  .countdown-num {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 2rem;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .countdown-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #F5E6C8;
+    margin-top: 0.4rem;
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    opacity: 0.6;
+    animation: bounce 2.5s ease infinite;
+  }
+  .scroll-hint span {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #F5E6C8;
+  }
+  .scroll-hint .arrow {
+    width: 1px;
+    height: 30px;
+    background: linear-gradient(to bottom, #F5E6C8, transparent);
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+
+  
+  section {
+    padding: 6rem 2rem;
+    position: relative;
+  }
+
+  .section-inner {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+    text-align: center;
+    color: var(--deep);
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+  }
+
+  
+  #welcome {
+    background: linear-gradient(160deg, var(--cream) 0%, var(--parchment) 100%);
+  }
+
+  .welcome-card {
+    background: #FFFDF9;
+    border: 1px solid #D4B896;
+    border-radius: 4px;
+    padding: 3.5rem 4rem;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 20px 70px rgba(62,39,35,0.12);
+  }
+
+  .welcome-card::before {
+    content: '❧';
+    position: absolute;
+    top: -1.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.5rem;
+    color: var(--gold);
+    background: #FFFDF9;
+    padding: 0 0.5rem;
+    line-height: 1;
+  }
+
+  .welcome-salutation {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+  }
+
+  .welcome-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    line-height: 2;
+    color: #3E2723;
+    font-style: italic;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .welcome-signature {
+    margin-top: 2rem;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    color: #5D3A1A;
+  }
+
+  
+  #couple {
+    background: var(--cream);
+    overflow: hidden;
+  }
+
+  #couple::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+  }
+
+  .couple-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-top: 4rem;
+    align-items: start;
+  }
+
+  .couple-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+
+  .couple-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .couple-card:first-child { transition-delay: 0.2s; }
+  .couple-card:last-child  { transition-delay: 0.5s; }
+
+  
+  .photo-frame {
+    position: relative;
+    width: 220px;
+    height: 290px;
+    border-radius: 110px 110px 16px 16px;
+    overflow: hidden;
+    border: 5px solid transparent;
+    background: linear-gradient(var(--cream), var(--cream)) padding-box,
+                linear-gradient(180deg, var(--gold-light), var(--peach)) border-box;
+    box-shadow: 0 15px 50px rgba(107,66,38,0.25), 0 0 0 1px rgba(200,151,58,0.15);
+    flex-shrink: 0;
+  }
+
+  .photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+
+  .photo-frame .photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(107,66,38,0.25) 100%);
+  }
+
+ 
+  .photo-frame::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 113px 113px 19px 19px;
+    border: 1px solid rgba(200,151,58,0.3);
+    pointer-events: none;
+  }
+
+  .couple-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.4rem;
+    color: var(--gold);
+    margin-top: 1.5rem;
+  }
+
+  .bride-name-card {
+    font-size: 2.8rem;
+    color: var(--deep);
+  }
+
+  .couple-role {
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: #5D3A1A;
+    margin-top: 0.3rem;
+    font-weight: 500;
+  }
+
+  .couple-desc {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-style: italic;
+    color: #4A2C17;
+    line-height: 1.8;
+    margin-top: 0.8rem;
+    max-width: 240px;
+  }
+
+  .couple-ampersand-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 5rem;
+    color: var(--gold-light);
+    opacity: 0.5;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  
+  #events {
+    background: linear-gradient(160deg, #F5EAD8 0%, var(--cream) 100%);
+  }
+
+  .events-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .event-card {
+    background: #FFFDF9;
+    border-radius: 4px;
+    padding: 2.8rem 2.5rem;
+    text-align: center;
+    border: 1px solid #D4B896;
+    box-shadow: 0 8px 40px rgba(62,39,35,0.1);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(62,39,35,0.18);
+  }
+
+  .event-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--rose));
+  }
+
+  .event-card-bg {
+    position: absolute;
+    bottom: -30px; right: -30px;
+    font-size: 8rem;
+    opacity: 0.04;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .event-icon {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-pale), var(--peach));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 1.8rem;
+    box-shadow: 0 4px 15px rgba(200,151,58,0.3);
+  }
+
+  .event-day {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+
+  .event-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: var(--deep);
+    margin: 0.5rem 0;
+    line-height: 1.1;
+  }
+
+  .event-time {
+    font-size: 0.78rem;
+    letter-spacing: 0.2em;
+    color: #5D3A1A;
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+  }
+
+  .event-desc {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-style: italic;
+    color: #4A2C17;
+    line-height: 1.7;
+  }
+
+ 
+  #venue {
+    background: var(--cream);
+  }
+
+  .venue-grid {
+    margin-top: 3.5rem;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .venue-info {
+    text-align: center;
+  }
+
+  .venue-name {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    color: var(--deep);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+  }
+
+  .venue-address {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    color: #3E2723;
+    line-height: 2;
+  }
+
+  .venue-detail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+    color: #3E2723;
+    font-weight: 500;
+  }
+
+  .venue-detail .icon {
+    font-size: 1.1rem;
+  }
+
+ 
+  #rsvp {
+    background: linear-gradient(135deg, #2C1A0E 0%, #1A0D06 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #rsvp::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23B8860B' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .rsvp-glow {
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(184,134,11,0.2), transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .rsvp-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  #rsvp .section-tag { color: #F5E6C8; }
+
+  .rsvp-title {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.6rem, 4vw, 2.8rem);
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+
+  .rsvp-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    font-style: italic;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 2.5rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+  }
+
+  .rsvp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 1.1rem 2.8rem;
+    border-radius: 60px;
+    box-shadow: 0 8px 30px rgba(37,211,102,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .rsvp-btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(37,211,102,0.5);
+  }
+
+  .rsvp-btn svg {
+    width: 22px; height: 22px;
+    fill: #fff;
+    flex-shrink: 0;
+  }
+
+  .rsvp-note {
+    margin-top: 1.5rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .rsvp-deadline {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.6rem 1.5rem;
+    border: 1px solid rgba(184,134,11,0.6);
+    border-radius: 2px;
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #F5E6C8;
+  }
+
+  
+  footer {
+    background: #1e0e05;
+    text-align: center;
+    padding: 3rem 2rem;
+  }
+
+  .footer-names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: #D4A017;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-date {
+    font-size: 0.7rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    color: rgba(255,255,255,0.3);
+  }
+
+  .footer-credit {
+    margin-top: 1.8rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(184,134,11,0.2);
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+  }
+
+  .footer-insta {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: #D4A017;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: none;
+    margin-left: 0.4rem;
+    opacity: 0.85;
+    transition: opacity 0.3s ease, color 0.3s ease;
+  }
+
+  .footer-insta:hover {
+    opacity: 1;
+    color: #fff;
+  }
+
+  
+  .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  
+  .parallax-section {
+    background-attachment: fixed;
+  }
+
+  
+  @media (max-width: 768px) {
+    section { padding: 4rem 1.2rem; }
+
+    .welcome-card { padding: 2.5rem 1.5rem; }
+
+    .couple-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .events-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .venue-info { padding-right: 0; }
+
+    .countdown { gap: 0.8rem; }
+    .countdown-unit { min-width: 58px; padding: 0.7rem 0.8rem 0.5rem; }
+    .countdown-num { font-size: 1.5rem; }
+
+    .hero-frame { inset: 12px; }
+
+    .photo-frame { width: 180px; height: 240px; }
+
+    .couple-ampersand-divider { display: none; }
+  }
+
+  @media (max-width: 480px) {
+    .photo-frame { width: 150px; height: 200px; }
+    .hero-names { line-height: 1.2; }
+  }
+</style>
+</head>
+<body>
+
+
+<section id="hero">
+
+ 
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-frame">
+    <span class="corner tl"></span>
+    <span class="corner tr"></span>
+    <span class="corner bl"></span>
+    <span class="corner br"></span>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-label">With the blessings of Allah ✦ A Joyous Invitation</p>
+
+    <div class="hero-names">
+      <span class="bride-name">Tabarruk Fatma</span>
+      <span class="hero-ampersand">&amp;</span>
+      <span>Sahil parwaz</span>
+    </div>
+
+    <p class="hero-subtitle">Are joyfully getting married</p>
+    <p class="hero-date">6th &amp; 7th April · 2026</p>
+
+    
+    <div class="countdown">
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-days">00</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-hours">00</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-mins">00</span>
+        <span class="countdown-label">Mins</span>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-secs">00</span>
+        <span class="countdown-label">Secs</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="arrow"></div>
+  </div>
+</section>
+
+
+
+<section id="welcome">
+  <div class="section-inner reveal">
+    <p class="section-tag">A Message from the Family</p>
+
+    <div class="welcome-card">
+      <p class="welcome-salutation">Bismillah ir-Rahman ir-Rahim</p>
+
+      <p class="welcome-text">
+        With hearts overflowing with gratitude and eyes shining with joy, we — the family of
+        <strong>Tabarruk Fatma</strong> — warmly invite you to celebrate the most beautiful
+        chapter of our daughter's life. As two souls prepare to begin their journey together
+        under the grace of Allah, we humbly request the honour of your presence, your prayers,
+        and your blessings. Your love and warmth will make these cherished moments complete.
+      </p>
+
+      <div class="divider"><div class="divider-diamond"></div></div>
+
+      <p class="welcome-signature">— Tabarruk's Family</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="couple">
+  <div class="section-inner">
+    <p class="section-tag reveal">The Couple</p>
+    <h2 class="section-title reveal">Meet the Bride &amp; Groom</h2>
+
+    <div class="divider reveal"><div class="divider-diamond"></div></div>
+
+    <div class="couple-grid" style="position:relative;">
+
+      
+      <div class="couple-card" id="bride-card">
+        
+        <div class="photo-frame">
+          <img src="images/tabarruk.jpeg"
+               alt="Tabarruk Fatma — Bride">
+          <div class="photo-overlay"></div>
+        </div>
+
+        <p class="couple-name">Tabarruk Fatma</p>
+        <p class="couple-role">✦ The Bride ✦</p>
+        <p class="couple-desc">Graceful, radiant, and full of life — she carries the warmth of a thousand suns.</p>
+      </div>
+
+      
+      <div class="couple-ampersand-divider" aria-hidden="true">&amp;</div>
+
+      
+      <div class="couple-card" id="groom-card">
+        
+        <div class="photo-frame">
+          <img src="images/sahil.jpeg"
+               alt="Sahil — Groom">
+          <div class="photo-overlay"></div>
+        </div>
+
+        <p class="couple-name">Sahil parwaz</p>
+        <p class="couple-role">✦ The Groom ✦</p>
+        <p class="couple-desc">Kind-hearted and steadfast — he found his forever in her smile.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="events">
+  <div class="section-inner">
+    <p class="section-tag reveal">Save the Dates</p>
+    <h2 class="section-title reveal">Celebration Events</h2>
+
+    <div class="divider reveal"><div class="divider-diamond"></div></div>
+
+    <div class="events-grid">
+
+      
+      <div class="event-card reveal">
+        <div class="event-card-bg">🌸</div>
+        <div class="event-icon">🌼</div>
+        <p class="event-day">Monday · 6th April 2026</p>
+        <h3 class="event-title">Haldi & Mehendi</h3>
+        <p class="event-time">📍 Begins at 11:00 AM</p>
+        <p class="event-desc">
+          A golden afternoon filled with the fragrance of turmeric, the art of henna,
+          songs of joy and the laughter of loved ones. Come dressed in vibrant colours!
+        </p>
+      </div>
+
+      
+      <div class="event-card reveal" style="transition-delay:0.2s">
+        <div class="event-card-bg">💍</div>
+        <div class="event-icon">✨</div>
+        <p class="event-day">Tuesday · 7th April 2026</p>
+        <h3 class="event-title">The Wedding</h3>
+        <p class="event-time">📍 Nikah at 8:00 PM · Reception 1:00 PM onwards</p>
+        <p class="event-desc">
+          The sacred union — a day of love, prayers, and eternal promises. Join us as
+          Tabarruk &amp; Sahil embark on their beautiful journey together.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="venue">
+  <div class="section-inner">
+    <p class="section-tag reveal">Where to Find Us</p>
+    <h2 class="section-title reveal">Venue &amp; Location</h2>
+
+    <div class="divider reveal"><div class="divider-diamond"></div></div>
+
+    <div class="venue-grid reveal">
+      <div class="venue-info">
+        <h3 class="venue-name">Balwabari, Bahadurganj</h3>
+        <h3 class="venue-name">855101</h3>
+       
+        <div class="venue-detail"><span class="icon">🕙</span> Haldi/Mehendi: 6th Apr, 11:00 AM</div>
+        <div class="venue-detail"><span class="icon">💍</span> Nikah: 7th Apr, 8:00 PM</div>
+        <div class="venue-detail"><span class="icon">🌙</span> Reception: 7th Apr, 1:00 PM</div>
+        <div class="venue-detail"><span class="icon">📞</span> +91 98541 68542 (Enquiries)</div>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="rsvp">
+  <div class="rsvp-glow"></div>
+  <div class="section-inner rsvp-content">
+
+    <p class="section-tag">Kindly Respond</p>
+    <h2 class="rsvp-title">Will You Join Us?</h2>
+
+    <div class="divider" style="max-width:200px;margin:1rem auto 1.5rem;">
+      <div class="divider-diamond" style="background:var(--gold-pale)"></div>
+    </div>
+
+    <p class="rsvp-subtitle">
+      Your presence will be our greatest gift. Please let us know you're coming
+      so we can celebrate with you in the most joyous way possible.
+    </p>
+
+    
+    <a class="rsvp-btn"
+       href="https://wa.me/919988554466?text=Hello!%20I%20am%20excited%20to%20attend%20Tabarruk%20%26%20Sahil's%20wedding!%20My%20name%20is%20_______"
+       target="_blank" rel="noopener">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      RSVP on WhatsApp
+    </a>
+
+    <p class="rsvp-note">Tap to open WhatsApp with a pre-filled message</p>
+    <div class="rsvp-deadline">Kindly confirm by 31st March 2026</div>
+
+  </div>
+</section>
+
+
+
+<footer>
+  <p class="footer-names">Tabarruk Fatma <span style="margin: 0 15px;">&</span> Sahil Parwaz</p>
+  <p class="footer-date">6th &amp; 7th April · 2026 · BAHADURGANJ</p>
+  <span class="ornament">✦ ❧ ✦</span>
+  <p class="footer-bottom">Made with love · May Allah bless this union</p>
+  <p class="footer-credit">
+    Designed by
+    <a href="https://instagram.com/mr.nawaz._07" target="_blank" rel="noopener" class="footer-insta">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" style="vertical-align:middle;margin-right:3px;margin-bottom:1px"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>@mr.nawaz._07
+    </a>
+  </p>
+</footer>
+
+
+
+<script>
+  
+  const weddingDate = new Date('2026-04-06T10:00:00').getTime();
+
+  function updateCountdown() {
+    const now = Date.now();
+    const diff = weddingDate - now;
+
+    if (diff <= 0) {
+      document.querySelector('.countdown').innerHTML =
+        '<p style="font-family:\'Great Vibes\',cursive;font-size:2rem;color:#fff;letter-spacing:0.05em">Today is the Day! 🎉</p>';
+      return;
+    }
+
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+
+    document.getElementById('cd-days').textContent  = String(d).padStart(2,'0');
+    document.getElementById('cd-hours').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-mins').textContent  = String(m).padStart(2,'0');
+    document.getElementById('cd-secs').textContent  = String(s).padStart(2,'0');
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+
+  
+  const heroBg = document.getElementById('heroBg');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    heroBg.style.transform = `scale(1.08) translateY(${y * 0.3}px)`;
+  }, { passive: true });
+
+
+  
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  
+  document.querySelectorAll('.couple-card').forEach(el => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.15 });
+    observer.observe(el);
+  });
+
+
+  
+  (function createStars() {
+    const rsvp = document.getElementById('rsvp');
+    for (let i = 0; i < 30; i++) {
+      const star = document.createElement('div');
+      const size = Math.random() * 3 + 1;
+      star.style.cssText = `
+        position:absolute;
+        left:${Math.random()*100}%;
+        top:${Math.random()*100}%;
+        width:${size}px;
+        height:${size}px;
+        background:rgba(255,255,255,${Math.random()*0.5+0.1});
+        border-radius:50%;
+        animation: twinkle ${Math.random()*4+2}s ease-in-out infinite;
+        animation-delay:${Math.random()*4}s;
+        pointer-events:none;
+      `;
+      rsvp.appendChild(star);
+    }
+  })();
+</script>
+
+<style>
+  @keyframes twinkle {
+    0%,100% { opacity: 0.2; transform: scale(1); }
+    50%      { opacity: 1;   transform: scale(1.5); }
+  }
+</style>
+
+</body>
+</html>
